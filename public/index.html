@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070a18" />
+  <title>Dialed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=8" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main id="app">
+    <!-- Title screen -->
+    <section id="home" class="title-screen" hidden>
+      <button class="icon-btn gear" data-open="settings" aria-label="Settings">⚙︎</button>
+      <div class="hero">
+        <svg class="hero-art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0,300 L0,40.0 L10,42.3 L20,44.5 L30,46.5 L40,48.1 L50,49.2 L60,49.9 L70,50.0 L80,49.5 L90,48.5 L100,47.1 L110,45.2 L120,43.1 L130,40.8 L140,38.4 L150,36.2 L160,34.1 L170,32.4 L180,31.1 L190,30.3 L200,30.0 L210,30.3 L220,31.1 L230,32.4 L240,34.1 L250,36.2 L260,38.4 L270,40.8 L280,43.1 L290,45.2 L300,47.1 L310,48.5 L320,49.5 L330,50.0 L340,49.9 L350,49.2 L360,48.1 L370,46.5 L380,44.5 L390,42.3 L400,40.0 L400,300 Z" fill="#1c2a6b"/><path d="M0,300 L0,78.1 L10,80.1 L20,81.6 L30,82.4 L40,82.6 L50,82.0 L60,80.8 L70,79.0 L80,76.7 L90,74.0 L100,71.1 L110,68.1 L120,65.3 L130,62.7 L140,60.5 L150,58.8 L160,57.8 L170,57.4 L180,57.7 L190,58.7 L200,60.4 L210,62.5 L220,65.1 L230,67.9 L240,70.9 L250,73.8 L260,76.5 L270,78.9 L280,80.7 L290,82.0 L300,82.6 L310,82.5 L320,81.7 L330,80.2 L340,78.3 L350,75.8 L360,73.0 L370,70.1 L380,67.1 L390,64.4 L400,61.9 L400,300 Z" fill="#3b5bdb"/><path d="M0,300 L0,114.5 L10,114.7 L20,114.0 L30,112.6 L40,110.5 L50,107.8 L60,104.7 L70,101.4 L80,97.9 L90,94.6 L100,91.5 L110,89.0 L120,87.0 L130,85.8 L140,85.3 L150,85.7 L160,86.8 L170,88.7 L180,91.2 L190,94.2 L200,97.5 L210,101.0 L220,104.3 L230,107.5 L240,110.2 L250,112.4 L260,113.9 L270,114.6 L280,114.5 L290,113.6 L300,112.0 L310,109.7 L320,106.8 L330,103.6 L340,100.2 L350,96.8 L360,93.5 L370,90.6 L380,88.2 L390,86.5 L400,85.5 L400,300 Z" fill="#7048e8"/><path d="M0,300 L0,143.7 L10,141.4 L20,138.6 L30,135.2 L40,131.6 L50,127.8 L60,124.2 L70,120.9 L80,118.2 L90,116.0 L100,114.7 L110,114.2 L120,114.5 L130,115.7 L140,117.7 L150,120.4 L160,123.6 L170,127.2 L180,130.9 L190,134.6 L200,138.0 L210,141.0 L220,143.3 L230,145.0 L240,145.8 L250,145.7 L260,144.8 L270,143.0 L280,140.5 L290,137.5 L300,134.0 L310,130.3 L320,126.6 L330,123.1 L340,120.0 L350,117.4 L360,115.5 L370,114.4 L380,114.2 L390,114.8 L400,116.3 L400,300 Z" fill="#b44fd6"/><path d="M0,300 L0,165.3 L10,161.7 L20,158.0 L30,154.3 L40,151.0 L50,148.2 L60,146.1 L70,144.7 L80,144.2 L90,144.5 L100,145.7 L110,147.7 L120,150.3 L130,153.5 L140,157.1 L150,160.8 L160,164.5 L170,167.9 L180,170.9 L190,173.3 L200,174.9 L210,175.8 L220,175.7 L230,174.8 L240,173.1 L250,170.6 L260,167.6 L270,164.1 L280,160.4 L290,156.7 L300,153.2 L310,150.0 L320,147.4 L330,145.5 L340,144.4 L350,144.2 L360,144.8 L370,146.3 L380,148.5 L390,151.4 L400,154.7 L400,300 Z" fill="#e64980"/><path d="M0,300 L0,184.8 L10,181.8 L20,179.2 L30,177.1 L40,175.8 L50,175.3 L60,175.6 L70,176.7 L80,178.5 L90,181.0 L100,183.9 L110,187.2 L120,190.6 L130,194.1 L140,197.2 L150,200.0 L160,202.3 L170,203.8 L180,204.6 L190,204.6 L200,203.8 L210,202.2 L220,199.9 L230,197.1 L240,193.9 L250,190.5 L260,187.1 L270,183.8 L280,180.8 L290,178.4 L300,176.6 L310,175.6 L320,175.3 L330,175.9 L340,177.2 L350,179.3 L360,181.9 L370,185.0 L380,188.3 L390,191.8 L400,195.2 L400,300 Z" fill="#ff7a59"/><path d="M0,300 L0,209.0 L10,207.9 L20,207.4 L30,207.6 L40,208.5 L50,210.1 L60,212.2 L70,214.7 L80,217.5 L90,220.5 L100,223.4 L110,226.1 L120,228.5 L130,230.5 L140,231.8 L150,232.5 L160,232.5 L170,231.8 L180,230.5 L190,228.6 L200,226.2 L210,223.4 L220,220.5 L230,217.6 L240,214.7 L250,212.2 L260,210.1 L270,208.6 L280,207.6 L290,207.4 L300,207.9 L310,209.0 L320,210.7 L330,213.0 L340,215.6 L350,218.5 L360,221.5 L370,224.3 L380,227.0 L390,229.2 L400,231.0 L400,300 Z" fill="#ffb347"/><path d="M0,300 L0,240.2 L10,240.9 L20,242.1 L30,243.7 L40,245.7 L50,248.0 L60,250.3 L70,252.6 L80,254.8 L90,256.7 L100,258.3 L110,259.4 L120,259.9 L130,259.9 L140,259.4 L150,258.4 L160,256.9 L170,255.0 L180,252.8 L190,250.5 L200,248.1 L210,245.9 L220,243.9 L230,242.2 L240,241.0 L250,240.2 L260,240.0 L270,240.4 L280,241.2 L290,242.6 L300,244.4 L310,246.5 L320,248.7 L330,251.1 L340,253.4 L350,255.5 L360,257.3 L370,258.7 L380,259.6 L390,260.0 L400,259.8 L400,300 Z" fill="#ffe08a"/></svg>
+        <div class="hero-dial" aria-hidden="true"><div class="hero-knob"></div></div>
+        <h1 class="wordmark">DIALED</h1>
+      </div>
+      <p class="tagline">Read the room. Find the spot.</p>
+      <div class="menu">
+        <button class="pill" data-go="play">Play</button>
+        <button class="pill" data-open="packs">Packs</button>
+        <button class="pill" data-go="howto">How to play</button>
+      </div>
+    </section>
+
+    <!-- Join / Host -->
+    <section id="play" class="panel-screen" hidden>
+      <button class="back" data-go="home">‹ Back</button>
+      <div class="tabs" role="tablist">
+        <button class="tab on" data-tab="join" role="tab">Join game</button>
+        <button class="tab" data-tab="host" role="tab">Host game</button>
+      </div>
+      <div id="tab-join" class="tabpane">
+        <label class="field">Room code <input id="codeInput" maxlength="4" autocapitalize="characters" autocomplete="off" spellcheck="false" /></label>
+        <label class="field">Your name <input id="nameJoin" maxlength="20" autocomplete="nickname" /></label>
+        <button id="joinBtn" class="pill light">Join game</button>
+      </div>
+      <div id="tab-host" class="tabpane" hidden>
+        <label class="field">Your name <input id="nameHost" maxlength="20" autocomplete="nickname" /></label>
+        <button id="createBtn" class="pill light">Next</button>
+      </div>
+      <p id="homeErr" class="err"></p>
+    </section>
+
+    <!-- How to play -->
+    <section id="howto" class="panel-screen" hidden>
+      <button class="back" data-go="home">‹ Back</button>
+      <h2>How to play</h2>
+      <ol class="rules">
+        <li><b>Two words, one dial.</b> Each card is a spectrum, like <i>Breakfast food ↔ Midnight snack</i>.</li>
+        <li><b>Everyone writes first.</b> At the start, each player gets a few cards, about 10 rounds' worth in total, each with a secret spot only they can see. Write one clue for each, like "Cold pizza."</li>
+        <li><b>Then guess together.</b> Clues come up one at a time. Whoever wrote it stays quiet while everyone else turns the dial, argues it out, and locks it in.</li>
+        <li><b>Score as a team.</b> Bullseye is 4, close is 3, near is 2. Play every clue, then see how in sync you are.</li>
+      </ol>
+      <button class="pill light" data-go="play">Let's play</button>
+    </section>
+
+    <!-- Packs -->
+    <section id="packs" class="panel-screen" hidden>
+      <button class="back" data-back>‹ Back</button>
+      <h2 id="packsTitle">Packs</h2>
+      <p id="packsHint" class="hint"></p>
+      <div id="packGrid" class="pack-grid"></div>
+      <div id="packPreview" class="pack-preview" hidden></div>
+    </section>
+
+    <!-- Settings -->
+    <section id="settings" class="panel-screen" hidden>
+      <button class="back" data-back>‹ Back</button>
+      <h2 class="center">Settings</h2>
+      <div class="set-group">
+        <div class="set-label">Player</div>
+        <div class="profile">
+          <div id="avatarBig" class="avatar big"></div>
+          <input id="setName" maxlength="20" placeholder="Your name" autocomplete="nickname" />
+        </div>
+        <div id="emojiPick" class="emoji-pick"></div>
+        <div id="colorPick" class="color-pick"></div>
+      </div>
+      <div class="set-group">
+        <div class="set-label">Effects</div>
+        <label class="toggle-row"><span>Theme music</span><input type="checkbox" id="setMusic" /><i></i></label>
+        <label class="toggle-row"><span>Vibration<small>Android phones only</small></span><input type="checkbox" id="setHaptics" /><i></i></label>
+        <label class="toggle-row"><span>Reduce motion<small>Stops the drifting stars</small></span><input type="checkbox" id="setCalm" /><i></i></label>
+      </div>
+      <button class="pill light" data-back>Done</button>
+    </section>
+
+    <!-- Name prompt for people arriving from an invite link -->
+    <section id="namePrompt" class="panel-screen" hidden>
+      <h2>Joining room <span id="promptCode" class="code"></span></h2>
+      <label class="field">Your name <input id="nameInput2" maxlength="20" autocomplete="nickname" /></label>
+      <button id="enterBtn" class="pill light">Join game</button>
+    </section>
+
+    <!-- Room -->
+    <section id="room" class="panel-screen" hidden>
+      <header class="top">
+        <a href="/" class="logo">DIALED</a>
+        <div id="timer" class="timer" role="timer" aria-label="Time left to write clues" hidden></div>
+        <div class="top-right">
+          <button id="copyLink" class="chip" title="Copy invite link"><b id="roomCode"></b> · invite</button>
+          <button class="icon-btn small" data-open="settings" aria-label="Settings">⚙︎</button>
+        </div>
+      </header>
+      <div id="status" class="status"></div>
+
+      <div id="board" hidden>
+        <div class="gauge-wrap">
+          <svg id="track" class="gauge" viewBox="0 0 220 122" aria-label="Spectrum dial">
+            <defs>
+              <linearGradient id="arcGrad" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0" stop-color="#3b5bdb" /><stop offset=".35" stop-color="#7048e8" />
+                <stop offset=".65" stop-color="#b44fd6" /><stop offset="1" stop-color="#e64980" />
+              </linearGradient>
+            </defs>
+            <path class="arc" d="M10 112 A100 100 0 0 1 210 112 L166 112 A56 56 0 0 0 54 112 Z" />
+            <g id="zones" hidden><path class="z z2" /><path class="z z3" /><path class="z z4" /></g>
+            <g id="marker">
+              <line class="needle" x1="110" y1="112" x2="110" y2="16" />
+              <circle class="hub" cx="110" cy="112" r="11" />
+            </g>
+          </svg>
+          <div class="ends"><span id="leftWord"></span><span id="rightWord"></span></div>
+        </div>
+        <div id="clueShow" class="clue"></div>
+      </div>
+
+      <div id="lobbyPacks" hidden></div>
+      <div id="actions"></div>
+      <div id="lobbyExtras" hidden></div>
+
+      <div class="players">
+        <div class="scoreline">Team score <b id="score">0</b> · Round <b id="round">0</b></div>
+        <ul id="playerList"></ul>
+      </div>
+      <p id="roomErr" class="err"></p>
+    </section>
+  </main>
+  <div id="floaters" aria-hidden="true"></div>
+  <script src="/pack-art.js?v=1"></script>
+  <script src="/music.js?v=4"></script>
+  <script src="/app.js?v=12"></script>
+</body>
+</html>

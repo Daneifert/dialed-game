@@ -1,0 +1,14 @@
+{
+  "name": "dialed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dialed: an original real-time spectrum guessing party game",
+  "scripts": {
+    "dev": "wrangler dev --ip 0.0.0.0 --port 8787",
+    "deploy": "wrangler deploy",
+    "test": "node tests/core.mjs && node tests/game-loop.mjs && node tests/decks.mjs && node tests/timer.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.162.0"
+  }
+}
