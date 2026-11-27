@@ -516,6 +516,23 @@ function updateMusic() {
 }
 document.addEventListener("visibilitychange", updateMusic);
 
+// ---------- auto-update ----------
+// A tab left open across a deploy keeps running the old code. When the tab comes back into view
+// (and every few minutes), compare our app.js version with the live page's; if it changed, reload.
+// Seats survive a reload, so the only thing we avoid is reloading mid-clue.
+const MY_VERSION = (document.querySelector('script[src*="app.js"]')?.src.match(/v=(\d+)/) || [])[1];
+async function checkForUpdate() {
+  if (!MY_VERSION || document.hidden) return;
+  if (state?.phase === "write" && state.mine.some((p) => !p.clue)) return; // don't lose a half-typed clue
+  try {
+    const html = await (await fetch("/", { cache: "no-store" })).text();
+    const live = (html.match(/app\.js\?v=(\d+)/) || [])[1];
+    if (live && live !== MY_VERSION) location.reload();
+  } catch {}
+}
+document.addEventListener("visibilitychange", checkForUpdate);
+setInterval(checkForUpdate, 5 * 60 * 1000);
+
 // ---------- writing countdown ----------
 // The server owns the deadline; we only display it. clockSkew corrects for a phone clock that's off.
 let clockSkew = 0;
